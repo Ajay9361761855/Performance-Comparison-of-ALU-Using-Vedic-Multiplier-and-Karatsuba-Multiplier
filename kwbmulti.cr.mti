@@ -1,0 +1,8 @@
+{E:/Final year project phase 1/Simulation/ModelSim_Simulation/kwbmul.v} {1 {vlog -work work {E:/Final year project phase 1/Simulation/ModelSim_Simulation/kwbmul.v}
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module kwbmulti
+
+Top level modules:
+	kwbmulti
+
+} {} {}}
